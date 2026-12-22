@@ -1,0 +1,545 @@
+/* =====================================
+   FITLIFE PUBLIC WEBSITE
+   Premium Earthy Design
+===================================== */
+
+:root {
+  --public-carbon: #2b362e;
+  --public-spring: #bfc4a3;
+  --public-oat: #f5f0e8;
+  --public-leaf: #6b8063;
+  --public-linen: #b2ab9c;
+}
+
+.public-home,
+.public-home * {
+  box-sizing: border-box;
+}
+
+.public-home {
+  background: var(--public-oat);
+  color: var(--public-carbon);
+  min-height: 100vh;
+  font-family: inherit;
+}
+
+/* NAVBAR */
+
+.public-navbar {
+  background: var(--public-carbon);
+  color: var(--public-oat);
+  padding: 17px 6%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.public-navbar-inner {
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.public-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--public-oat);
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.public-brand-icon {
+  width: 36px;
+  height: 36px;
+  background: var(--public-spring);
+  color: var(--public-carbon);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.public-nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.public-nav-links a,
+.public-login-link {
+  color: var(--public-oat);
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.public-nav-links a:hover,
+.public-nav-links a.active,
+.public-login-link:hover {
+  color: var(--public-spring);
+}
+
+.public-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.public-join-button,
+.public-primary-button {
+  background: var(--public-spring);
+  color: var(--public-carbon);
+  padding: 13px 23px;
+  border-radius: 4px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.2s;
+}
+
+.public-join-button:hover,
+.public-primary-button:hover {
+  background: var(--public-oat);
+  transform: translateY(-2px);
+}
+
+.public-secondary-button {
+  color: var(--public-oat);
+  border: 1px solid var(--public-linen);
+  padding: 13px 23px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.2s;
+}
+
+.public-secondary-button:hover {
+  background: var(--public-oat);
+  color: var(--public-carbon);
+}
+
+/* HERO */
+
+.public-hero {
+  min-height: 640px;
+  background: var(--public-carbon);
+  color: var(--public-oat);
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  padding: 75px 7%;
+  gap: 45px;
+}
+
+.public-hero-content {
+  max-width: 650px;
+}
+
+.public-eyebrow {
+  color: var(--public-leaf);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  display: block;
+  margin-bottom: 22px;
+}
+
+.public-hero .public-eyebrow,
+.public-cta .public-eyebrow {
+  color: var(--public-spring);
+}
+
+.public-hero h1 {
+  font-size: clamp(48px, 6vw, 82px);
+  line-height: 0.98;
+  letter-spacing: -3px;
+  margin: 0 0 25px;
+  font-weight: 900;
+}
+
+.public-hero h1 span {
+  color: var(--public-spring);
+}
+
+.public-hero-content > p {
+  color: var(--public-linen);
+  line-height: 1.8;
+  max-width: 490px;
+  margin-bottom: 30px;
+}
+
+.public-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.public-hero-image {
+  min-height: 450px;
+  border-radius: 5px;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(0deg, rgba(43, 54, 46, 0.65), rgba(43, 54, 46, 0.05)),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200")
+      center/cover;
+}
+
+.public-image-overlay {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  color: white;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.public-hero-stats {
+  display: flex;
+  gap: 45px;
+  margin-top: 50px;
+}
+
+.public-hero-stats h3 {
+  color: var(--public-spring);
+  font-size: 25px;
+  margin: 0 0 5px;
+}
+
+.public-hero-stats span {
+  color: var(--public-linen);
+  font-size: 12px;
+}
+
+/* INTRODUCTION */
+
+.public-intro {
+  padding: 100px 9%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.public-section-heading h2 {
+  font-size: clamp(32px, 4vw, 50px);
+  line-height: 1.12;
+  margin: 0;
+  font-weight: 900;
+}
+
+.public-section-heading h2 span {
+  color: var(--public-leaf);
+}
+
+.public-intro > p {
+  color: #6e746b;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+.public-text-link {
+  color: var(--public-leaf);
+  text-decoration: none;
+  font-weight: 800;
+  display: inline-block;
+  margin-top: 18px;
+}
+
+.public-text-link:hover {
+  color: var(--public-carbon);
+}
+
+/* FEATURES */
+
+.public-features {
+  background: #ebe7dd;
+  padding: 95px 8%;
+}
+
+.public-features > .public-section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.public-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.public-feature-card {
+  background: var(--public-oat);
+  border: 1px solid #ded9cd;
+  padding: 38px 30px;
+  min-height: 230px;
+  transition: 0.25s;
+}
+
+.public-feature-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--public-leaf);
+}
+
+.public-feature-card > span {
+  color: var(--public-leaf);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.public-feature-card h3 {
+  font-size: 22px;
+  margin: 25px 0 12px;
+}
+
+.public-feature-card p {
+  color: #777b71;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* CALL TO ACTION */
+
+.public-cta {
+  background: var(--public-carbon);
+  color: var(--public-oat);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.public-cta h2 {
+  font-size: clamp(35px, 5vw, 58px);
+  line-height: 1.1;
+  margin: 0 0 20px;
+}
+
+.public-cta p {
+  color: var(--public-linen);
+  margin: 0 auto 30px;
+  max-width: 550px;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+
+.public-footer {
+  background: #202921;
+  color: var(--public-oat);
+  padding: 35px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.public-footer h3 {
+  margin: 0 0 8px;
+  letter-spacing: 3px;
+}
+
+.public-footer p {
+  color: var(--public-linen);
+  font-size: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .public-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .public-hero-image {
+    min-height: 350px;
+  }
+
+  .public-intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .public-feature-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .public-navbar-inner {
+    flex-wrap: wrap;
+  }
+
+  .public-nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .public-nav-actions {
+    gap: 12px;
+  }
+
+  .public-join-button {
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+
+  .public-hero {
+    padding: 65px 6%;
+  }
+
+  .public-hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .public-hero-stats {
+    gap: 25px;
+  }
+
+  .public-feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .public-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* =====================================
+   MEMBERSHIP PLANS
+===================================== */
+
+.public-plans-section {
+  min-height: 500px;
+}
+
+.public-plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 50px;
+}
+
+.public-plan-card {
+  background: var(--public-oat);
+  border: 1px solid #ded9cd;
+  padding: 35px 30px;
+  display: flex;
+  flex-direction: column;
+  min-height: 440px;
+  transition: 0.25s ease;
+}
+
+.public-plan-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--public-leaf);
+  box-shadow: 0 15px 35px rgba(43, 54, 46, 0.08);
+}
+
+.public-plan-label {
+  color: var(--public-leaf);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.public-plan-card h3 {
+  font-size: 27px;
+  margin: 22px 0 15px;
+  color: var(--public-carbon);
+}
+
+.public-plan-price {
+  font-size: 48px;
+  font-weight: 900;
+  color: var(--public-carbon);
+  line-height: 1.2;
+}
+
+.public-plan-price span {
+  font-size: 25px;
+  vertical-align: top;
+  margin-right: 4px;
+}
+
+.public-plan-duration {
+  color: var(--public-leaf);
+  font-size: 14px;
+  font-weight: 700;
+  margin: 8px 0 18px;
+}
+
+.public-plan-description {
+  color: #777b71;
+  font-size: 14px;
+  line-height: 1.8;
+  min-height: 55px;
+}
+
+.public-plan-divider {
+  height: 1px;
+  background: #ded9cd;
+  margin: 20px 0;
+}
+
+.public-plan-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 25px;
+}
+
+.public-plan-card li {
+  color: #626b60;
+  font-size: 13px;
+  margin-bottom: 13px;
+}
+
+.public-plan-card li::before {
+  content: "✓";
+  color: var(--public-leaf);
+  font-weight: 900;
+  margin-right: 10px;
+}
+
+.public-plan-button {
+  text-align: center;
+  margin-top: auto;
+}
+
+.public-status-message {
+  text-align: center;
+  padding: 45px 15px;
+  color: var(--public-carbon);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.public-error {
+  color: #b23b3b;
+}
+
+/* MEMBERSHIP RESPONSIVE DESIGN */
+
+@media (max-width: 950px) {
+  .public-plans-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .public-plans-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .public-plan-card {
+    min-height: auto;
+  }
+}
