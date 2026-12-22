@@ -2,7 +2,7 @@ services:
   - type: web
     name: gym-management-backend
     runtime: node
-    rootDir: server
+    rootDir: gym-management-system/server
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /api/v1/health
